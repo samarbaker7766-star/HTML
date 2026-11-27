@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>جدول المحاضرات | الجامعة الإسلامية بمنيسوتا</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- الشريط العلوي -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+
+            <div>
+                <i class="fas fa-graduation-cap"></i>
+                <span data-ar="بوابة الطلاب الإلكترونية"
+                      data-en="Student Electronic Portal">
+                    بوابة الطلاب الإلكترونية
+                </span>
+            </div>
+
+            <div class="top-links">
+
+                <a href="https://www.ium-usa.com/" target="_blank">
+                    <i class="fas fa-university"></i>
+                    <span data-ar="الموقع الرسمي للجامعة"
+                          data-en="Official University Website">
+                        الموقع الرسمي للجامعة
+                    </span>
+                </a>
+
+                <button type="button" id="languageToggle" class="language-button">
+                    <i class="fas fa-globe"></i>
+                    English
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- رأس الموقع -->
+    <header class="main-header">
+
+        <div class="container header-content">
+
+            <a href="index.html" class="logo-area">
+
+                <img src="images/logo.jpeg"
+                     width="85"
+                     height="85"
+                     alt="شعار الجامعة الإسلامية بمنيسوتا">
+
+                <div class="header-title">
+
+                    <h1 data-ar="الجامعة الإسلامية بمنيسوتا"
+                        data-en="Islamic University of Minnesota">
+                        الجامعة الإسلامية بمنيسوتا
+                    </h1>
+
+                    <p data-ar="كلية الحاسبات وتقنية المعلومات"
+                       data-en="College of Computing and Information Technology">
+                        كلية الحاسبات وتقنية المعلومات
+                    </p>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- قائمة التنقل -->
+    <nav class="main-nav">
+
+        <div class="container">
+
+            <ul class="nav-menu">
+
+                <li>
+                    <a href="index.html">
+                        <i class="fas fa-house"></i>
+                        <span data-ar="الرئيسية" data-en="Home">الرئيسية</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="profile.html">
+                        <i class="fas fa-user"></i>
+                        <span data-ar="الملف الشخصي" data-en="Profile">الملف الشخصي</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="specialties.html">
+                        <i class="fas fa-book-open"></i>
+                        <span data-ar="التخصصات" data-en="Specialties">التخصصات</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="schedule.html" class="active">
+                        <i class="fas fa-calendar-days"></i>
+                        <span data-ar="جدول المحاضرات" data-en="Schedule">جدول المحاضرات</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="announcements.html">
+                        <i class="fas fa-bullhorn"></i>
+                        <span data-ar="الإعلانات" data-en="Announcements">الإعلانات</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        <i class="fas fa-circle-info"></i>
+                        <span data-ar="عن المشروع" data-en="About">عن المشروع</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="videos.html">
+                        <i class="fas fa-photo-film"></i>
+                        <span data-ar="الوسائط" data-en="Media">الوسائط</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="register.html">
+                        <i class="fas fa-user-plus"></i>
+                        <span data-ar="التسجيل" data-en="Register">التسجيل</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+                        <i class="fas fa-envelope"></i>
+                        <span data-ar="تواصل معنا" data-en="Contact">تواصل معنا</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main>
+
+        <!-- عنوان الصفحة -->
+        <section class="page-banner">
+
+            <div class="container">
+
+                <span data-ar="التنظيم الأكاديمي"
+                      data-en="Academic Organization">
+                    التنظيم الأكاديمي
+                </span>
+
+                <h2 data-ar="جدول المحاضرات"
+                    data-en="Lecture Schedule">
+                    جدول المحاضرات
+                </h2>
+
+                <p data-ar="تابع جدول المحاضرات واطلع على تنظيم المواعيد الدراسية."
+                   data-en="View the lecture schedule and keep track of academic times.">
+                    تابع جدول المحاضرات واطلع على تنظيم المواعيد الدراسية.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- عرض الجدول -->
+        <section class="page-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span data-ar="مواعيد الدراسة"
+                          data-en="Class Timetable">
+                        مواعيد الدراسة
+                    </span>
+
+                    <h2 data-ar="الجدول الدراسي"
+                        data-en="Academic Timetable">
+                        الجدول الدراسي
+                    </h2>
+
+                    <p data-ar="يمكنك الاطلاع على صورة الجدول الدراسي من خلال المعاينة التالية."
+                       data-en="You can view the timetable using the preview below.">
+                        يمكنك الاطلاع على صورة الجدول الدراسي من خلال المعاينة التالية.
+                    </p>
+
+                </div>
+
+                <div class="schedule-card">
+
+                    <div class="schedule-card-header">
+
+                        <div>
+                            <i class="fas fa-calendar-week"></i>
+
+                            <h3 data-ar="جدول المحاضرات الجامعية"
+                                data-en="University Lecture Schedule">
+                                جدول المحاضرات الجامعية
+                            </h3>
+                        </div>
+
+                        <span data-ar="عرض الجدول"
+                              data-en="Schedule Preview">
+                            عرض الجدول
+                        </span>
+
+                    </div>
+
+                    <div class="schedule-image-container">
+
+                        <a href="images/schedule.jpeg" target="_blank">
+                            <img src="images/schedule.jpeg"
+                                 alt="صورة جدول المحاضرات الجامعية"
+                                 class="schedule-image">
+                        </a>
+
+                    </div>
+
+                    <div class="schedule-note">
+
+                        <i class="fas fa-circle-info"></i>
+
+                       <p data-ar="اضغط على صورة الجدول لفتحها بحجم أكبر. تأكد من متابعة أي تحديثات جديدة للمواعيد."
+   data-en="Click the timetable image to open it in a larger view. Check for any schedule updates.">
+    اضغط على صورة الجدول لفتحها بحجم أكبر. تأكد من متابعة أي تحديثات جديدة للمواعيد.
+  </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- التذييل -->
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div>
+
+                    <h3 data-ar="الجامعة الإسلامية بمنيسوتا"
+                        data-en="Islamic University of Minnesota">
+                        الجامعة الإسلامية بمنيسوتا
+                    </h3>
+
+                    <p data-ar="كلية الحاسبات وتقنية المعلومات"
+                       data-en="College of Computing and Information Technology">
+                        كلية الحاسبات وتقنية المعلومات
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <a href="index.html"
+                       data-ar="الرئيسية"
+                       data-en="Home">الرئيسية</a>
+
+                    <a href="specialties.html"
+                       data-ar="التخصصات"
+                       data-en="Specialties">التخصصات</a>
+
+                    <a href="announcements.html"
+                       data-ar="الإعلانات"
+                       data-en="Announcements">الإعلانات</a>
+
+                    <a href="contact.html"
+                       data-ar="تواصل معنا"
+                       data-en="Contact">تواصل معنا</a>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <p class="copyright"
+               data-ar="جميع الحقوق محفوظة © الجامعة الإسلامية بمنيسوتا"
+               data-en="All Rights Reserved © Islamic University of Minnesota">
+                جميع الحقوق محفوظة © الجامعة الإسلامية بمنيسوتا
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

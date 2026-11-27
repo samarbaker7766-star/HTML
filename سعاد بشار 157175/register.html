@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>التسجيل | الجامعة الإسلامية بمنيسوتا</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- الشريط العلوي -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+
+            <div class="top-links">
+                <span data-ar="بوابة الطالب الجامعية"
+                      data-en="University Student Portal">
+                    بوابة الطالب الجامعية
+                </span>
+            </div>
+
+            <button id="languageToggle" class="language-button" type="button">
+                English
+            </button>
+
+        </div>
+    </div>
+
+    <!-- رأس الموقع -->
+    <header class="main-header">
+        <div class="header-content">
+
+            <div class="logo-area">
+
+                <img src="images/logo.jpeg"
+                     alt="شعار الجامعة الإسلامية بمنيسوتا"
+                     width="85"
+                     height="85">
+
+                <div class="header-title">
+
+                    <h1 data-ar="الجامعة الإسلامية بمنيسوتا"
+                        data-en="Islamic University of Minnesota">
+                        الجامعة الإسلامية بمنيسوتا
+                    </h1>
+
+                    <p data-ar="كلية الحاسبات وتقنية المعلومات"
+                       data-en="College of Computing and Information Technology">
+                        كلية الحاسبات وتقنية المعلومات
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <!-- قائمة التنقل -->
+    <nav class="main-nav">
+        <ul class="nav-menu">
+
+            <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+
+            <li><a href="profile.html" data-ar="الملف الشخصي" data-en="Profile">الملف الشخصي</a></li>
+
+            <li><a href="specialties.html" data-ar="التخصصات" data-en="Specialties">التخصصات</a></li>
+
+            <li><a href="schedule.html" data-ar="جدول المحاضرات" data-en="Schedule">جدول المحاضرات</a></li>
+
+            <li><a href="announcements.html" data-ar="الإعلانات" data-en="Announcements">الإعلانات</a></li>
+
+            <li><a href="about.html" data-ar="عن المشروع" data-en="About">عن المشروع</a></li>
+
+            <li><a href="videos.html" data-ar="الوسائط" data-en="Media">الوسائط</a></li>
+
+            <li><a href="register.html" class="active" data-ar="التسجيل" data-en="Registration">التسجيل</a></li>
+
+            <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+
+        </ul>
+    </nav>
+
+    <!-- عنوان الصفحة -->
+    <section class="page-banner">
+
+        <h2 data-ar="التسجيل الجامعي"
+            data-en="University Registration">
+            التسجيل الجامعي
+        </h2>
+
+        <p data-ar="املأ النموذج التالي لإدخال بيانات التسجيل التجريبية"
+           data-en="Fill out the following form to enter sample registration information">
+            املأ النموذج التالي لإدخال بيانات التسجيل التجريبية
+        </p>
+
+    </section>
+
+    <!-- نموذج التسجيل -->
+    <main class="page-section">
+
+        <div class="section-heading">
+
+            <span data-ar="انضم إلينا"
+                  data-en="Join Us">
+                انضم إلينا
+            </span>
+
+            <h2 data-ar="نموذج التسجيل"
+                data-en="Registration Form">
+                نموذج التسجيل
+            </h2>
+
+            <p data-ar="يرجى تعبئة جميع الحقول المطلوبة."
+               data-en="Please fill in all required fields.">
+                يرجى تعبئة جميع الحقول المطلوبة.
+            </p>
+
+        </div>
+
+        <div class="schedule-card">
+
+            <div class="schedule-card-header">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                <h3 data-ar="البيانات الشخصية"
+                    data-en="Personal Information">
+                    البيانات الشخصية
+                </h3>
+
+            </div>
+
+            <form id="registerForm">
+
+                <!-- الاسم -->
+                <div class="form-group">
+
+                    <label for="studentName"
+                           data-ar="الاسم الكامل"
+                           data-en="Full Name">
+                        الاسم الكامل
+                    </label>
+
+                    <input type="text"
+                           id="studentName"
+                           name="studentName"
+                           placeholder="أدخل اسمك الكامل"
+                           data-ar-placeholder="أدخل اسمك الكامل"
+                           data-en-placeholder="Enter your full name"
+                           required>
+
+                </div>
+
+                <!-- البريد الإلكتروني -->
+                <div class="form-group">
+
+                    <label for="studentEmail"
+                           data-ar="البريد الإلكتروني"
+                           data-en="Email Address">
+                        البريد الإلكتروني
+                    </label>
+
+                    <input type="email"
+                           id="studentEmail"
+                           name="studentEmail"
+                           placeholder="example@email.com"
+                           required>
+
+                </div>
+
+                <!-- رقم الهاتف -->
+                <div class="form-group">
+
+                    <label for="studentPhone"
+                           data-ar="رقم الهاتف"
+                           data-en="Phone Number">
+                        رقم الهاتف
+                    </label>
+
+                    <input type="tel"
+                           id="studentPhone"
+                           name="studentPhone"
+                           placeholder="أدخل رقم الهاتف"
+                           data-ar-placeholder="أدخل رقم الهاتف"
+                           data-en-placeholder="Enter your phone number"
+                           required>
+
+                </div>
+
+                <!-- الجنس -->
+                <div class="form-group">
+
+                    <label data-ar="الجنس"
+                           data-en="Gender">
+                        الجنس
+                    </label>
+
+                    <div class="form-options">
+
+                        <label>
+                            <input type="radio" name="gender" value="male" required>
+                            <span data-ar="ذكر" data-en="Male">ذكر</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender" value="female">
+                            <span data-ar="أنثى" data-en="Female">أنثى</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- التخصص -->
+                <div class="form-group">
+
+                    <label for="studentSpecialty"
+                           data-ar="التخصص المطلوب"
+                           data-en="Desired Specialty">
+                        التخصص المطلوب
+                    </label>
+
+                    <select id="studentSpecialty"
+                            name="studentSpecialty"
+                            required>
+
+                        <option value=""
+                                data-ar="اختر التخصص"
+                                data-en="Select a specialty">
+                            اختر التخصص
+                        </option>
+
+                        <option value="AI"
+                                data-ar="الذكاء الاصطناعي"
+                                data-en="Artificial Intelligence">
+                            الذكاء الاصطناعي
+                        </option>
+
+                        <option value="CS"
+                                data-ar="علوم الحاسوب"
+                                data-en="Computer Science">
+                            علوم الحاسوب
+                        </option>
+
+                        <option value="Cybersecurity"
+                                data-ar="الأمن السيبراني"
+                                data-en="Cybersecurity">
+                            الأمن السيبراني
+                        </option>
+
+                        <option value="Information Systems"
+                                data-ar="نظم المعلومات"
+                                data-en="Information Systems">
+                            نظم المعلومات
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- الاهتمامات -->
+                <div class="form-group">
+
+                    <label data-ar="مجالات الاهتمام"
+                           data-en="Areas of Interest">
+                        مجالات الاهتمام
+                    </label>
+
+                    <div class="form-options">
+
+                        <label>
+                            <input type="checkbox" name="interests" value="Programming">
+                            <span data-ar="البرمجة" data-en="Programming">البرمجة</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="interests" value="AI">
+                            <span data-ar="الذكاء الاصطناعي" data-en="Artificial Intelligence">الذكاء الاصطناعي</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="interests" value="Networks">
+                            <span data-ar="الشبكات" data-en="Networks">الشبكات</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- الموافقة -->
+                <div class="form-group">
+
+                    <label>
+                        <input type="checkbox" id="agree" name="agree" required>
+
+                        <span data-ar="أوافق على صحة البيانات المدخلة."
+                              data-en="I confirm that the entered information is correct.">
+                            أوافق على صحة البيانات المدخلة.
+                        </span>
+                    </label>
+
+                </div>
+
+                <!-- زر الإرسال -->
+                <button type="submit"
+                        class="btn btn-gold"
+                        data-ar="إرسال نموذج التسجيل"
+                        data-en="Submit Registration Form">
+                    إرسال نموذج التسجيل
+                </button>
+
+            </form>
+            <p>
+                <a href="index.html"
+                   data-ar="العودة إلى الصفحة الرئيسية"
+                   data-en="Return to Home Page">
+                    العودة إلى الصفحة الرئيسية
+                </a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- تذييل الموقع -->
+    <footer class="main-footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <h3 data-ar="الجامعة الإسلامية بمنيسوتا"
+                    data-en="Islamic University of Minnesota">
+                    الجامعة الإسلامية بمنيسوتا
+                </h3>
+
+                <p data-ar="كلية الحاسبات وتقنية المعلومات"
+                   data-en="College of Computing and Information Technology">
+                    كلية الحاسبات وتقنية المعلومات
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+
+                <a href="about.html" data-ar="عن المشروع" data-en="About">عن المشروع</a>
+
+                <a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+
+                <a href="https://www.ium-usa.com/"
+                   target="_blank"
+                   data-ar="الموقع الرسمي للجامعة"
+                   data-en="Official University Website">
+                    الموقع الرسمي للجامعة
+                </a>
+
+            </div>
+
+        </div>
+
+        <p class="copyright"
+           data-ar="جميع الحقوق محفوظة © الجامعة الإسلامية بمنيسوتا"
+           data-en="All Rights Reserved © Islamic University of Minnesota">
+            جميع الحقوق محفوظة © الجامعة الإسلامية بمنيسوتا
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,976 @@
+/* =========================================
+   UNIVERSITY PORTAL
+   التصميم الرئيسي للموقع الجامعي
+   الألوان: كحلي - ذهبي - أبيض
+   ========================================= */
+
+/* 1. إعدادات عامة */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #142b49;
+    --navy-light: #203b5d;
+    --navy-dark: #0c1d33;
+    --gold: #d9bd80;
+    --gold-dark: #b99a5c;
+    --white: #ffffff;
+    --background: #f4f6fa;
+    --text: #344256;
+    --muted: #78869a;
+    --border: #e5e9f0;
+    --shadow: 0 8px 28px rgba(20, 43, 73, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.8;
+    direction: rtl;
+    text-align: right;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img,
+video {
+    max-width: 100%;
+}
+
+p {
+    line-height: 1.9;
+}
+
+/* 2. الشريط العلوي */
+
+.top-bar {
+    background-color: var(--navy-dark);
+    color: var(--white);
+    padding: 9px 5%;
+    font-size: 13px;
+}
+
+.top-bar-content {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.top-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* زر تغيير اللغة */
+
+.language-button {
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 5px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.language-button:hover {
+    background-color: var(--gold);
+    color: var(--navy-dark);
+}
+
+#languageToggle {
+    min-width: 85px;
+}
+
+/* 3. رأس الموقع */
+
+.main-header {
+    background-color: var(--white);
+    padding: 18px 5%;
+    border-bottom: 1px solid var(--border);
+}
+
+.header-content {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.logo-area img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.header-title h1 {
+    color: var(--navy);
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 2px;
+}
+
+.header-title p {
+    color: var(--gold-dark);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* 4. قائمة التنقل */
+
+.main-nav {
+    background-color: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(12, 29, 51, 0.12);
+}
+
+.nav-menu {
+    max-width: 1350px;
+    margin: auto;
+    padding: 0 15px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-menu li a {
+    display: block;
+    color: var(--white);
+    padding: 15px 13px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+    color: var(--gold);
+    background-color: rgba(255, 255, 255, 0.06);
+    border-bottom-color: var(--gold);
+}
+
+/* 5. القسم الرئيسي للصفحة الرئيسية */
+
+.hero-section {
+    min-height: 440px;
+    background: linear-gradient(120deg, var(--navy-dark), var(--navy-light));
+    color: var(--white);
+    padding: 75px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 1250px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero-label {
+    display: inline-block;
+    color: var(--gold);
+    border: 1px solid rgba(217, 189, 128, 0.5);
+    border-radius: 25px;
+    padding: 5px 18px;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.hero-text h2 {
+    font-size: clamp(28px, 4vw, 45px);
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    color: #e0e7f0;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-decoration {
+    width: 320px;
+    height: 320px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-icon {
+    color: var(--gold);
+    font-size: 115px;
+    position: relative;
+    z-index: 2;
+}
+
+.decoration-circle {
+    position: absolute;
+    border: 1px solid rgba(217, 189, 128, 0.3);
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 250px;
+    height: 250px;
+}
+
+.circle-two {
+    width: 320px;
+    height: 320px;
+}
+
+/* 6. الأزرار */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 25px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.btn-gold {
+    background-color: var(--gold);
+    color: var(--navy-dark);
+}
+
+.btn-gold:hover {
+    background-color: var(--gold-dark);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border-color: var(--gold);
+    color: var(--gold);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background-color: var(--gold);
+    color: var(--navy-dark);
+}
+
+/* 7. الأقسام العامة */
+
+.page-section {
+    max-width: 1250px;
+    width: 100%;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading > span {
+    color: var(--gold-dark);
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* 8. عنوان الصفحات الداخلية */
+
+.page-banner {
+    background: linear-gradient(115deg, var(--navy-dark), var(--navy-light));
+    color: var(--white);
+    text-align: center;
+    padding: 55px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-banner h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: var(--gold);
+}
+
+.page-banner p {
+    color: #e1e8f1;
+    font-size: 14px;
+}
+
+/* 9. بطاقات الخدمات والتخصصات */
+
+.services-grid,
+.specialties-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin: 30px 0;
+}
+
+.service-card,
+.specialty-card {
+    background-color: var(--white);
+    padding: 28px 22px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.service-card:hover,
+.specialty-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    box-shadow: 0 14px 32px rgba(20, 43, 73, 0.13);
+}
+
+.service-icon,
+.specialty-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 17px;
+    background-color: #f5f0e4;
+    color: var(--navy);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.service-card h3,
+.specialty-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.service-card p,
+.specialty-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* 10. البطاقات العامة */
+
+.schedule-card,
+.notice-card,
+.academic-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 28px;
+    margin: 25px auto;
+    box-shadow: var(--shadow);
+    max-width: 100%;
+}
+
+.schedule-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 17px;
+    margin-bottom: 22px;
+}
+
+.schedule-card-header i {
+    color: var(--gold-dark);
+    font-size: 22px;
+}
+
+.schedule-card-header h3 {
+    font-size: 18px;
+}
+
+.notice-card {
+    text-align: center;
+    max-width: 850px;
+}
+
+.notice-card h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.notice-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* 11. الصور والوسائط */
+
+.schedule-image-container {
+    width: 100%;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 9px;
+}
+
+.schedule-image {
+    display: block;
+    width: 100%;
+    max-width: 950px;
+    height: auto;
+    margin: auto;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.schedule-image:hover {
+    transform: scale(1.01);
+}
+
+.schedule-card video {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 10px;
+    background-color: var(--navy-dark);
+}
+
+.notice-card audio {
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 500px;
+}
+
+.schedule-note {
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+    margin-top: 18px;
+}
+
+/* 12. الملف الشخصي */
+
+.profile-card {
+    background-color: var(--white);
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 25px auto;
+    max-width: 100%;
+}
+
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #f5f0e4;
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    flex-shrink: 0;
+}
+
+.profile-info h2 {
+    color: var(--navy);
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.profile-label {
+    color: var(--gold-dark);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.profile-detail,
+.academic-item {
+    background-color: #f7f8fb;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.profile-detail strong,
+.academic-item strong {
+    color: var(--navy);
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.profile-detail span,
+.academic-item span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.academic-card ul {
+    padding-right: 25px;
+}
+
+.academic-card li {
+    padding: 8px 0;
+    color: var(--text);
+}
+
+/* 13. النماذج */
+
+#registerForm,
+#contactForm {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group > label {
+    display: block;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-group input:not([type="radio"]):not([type="checkbox"]),
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #dce2eb;
+    border-radius: 7px;
+    background-color: #fbfcfe;
+    color: var(--text);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--gold-dark);
+    box-shadow: 0 0 0 3px rgba(217, 189, 128, 0.15);
+    background-color: var(--white);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.form-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.form-options label,
+.form-group label:has(input[type="checkbox"]) {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+    accent-color: var(--gold-dark);
+    width: 17px;
+    height: 17px;
+}
+
+#registerForm button,
+#contactForm button {
+    min-width: 180px;
+}
+
+/* 14. المقدمة الإنجليزية */
+
+.english-intro {
+    background-color: var(--white);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    margin: 35px auto;
+    max-width: 100%;
+}
+
+.english-content {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+
+.english-content h2 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.english-content p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* 15. تذييل الموقع */
+
+.main-footer {
+    background-color: var(--navy-dark);
+    color: var(--white);
+    padding: 45px 6% 18px;
+    margin-top: 65px;
+}
+
+.footer-content {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.footer-content h3 {
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.footer-content p {
+    color: #c4ceda;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+}
+
+.footer-links a {
+    color: #dce4ed;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    max-width: 1250px;
+    margin: 30px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    color: #aeb9c8;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* 16. الروابط داخل البطاقات */
+
+.service-card a,
+.notice-card a:not(.btn) {
+    color: var(--gold-dark);
+    font-weight: 700;
+}
+
+.service-card a:hover,
+.notice-card a:not(.btn):hover {
+    color: var(--navy);
+}
+
+/* 17. تنسيق اللغة الإنجليزية */
+
+html[dir="ltr"] body {
+    direction: ltr;
+    text-align: left;
+}
+
+html[dir="ltr"] .academic-card ul {
+    padding-right: 0;
+    padding-left: 25px;
+}
+
+html[dir="ltr"] .form-options {
+    direction: ltr;
+}
+
+html[dir="ltr"] .schedule-card-header {
+    flex-direction: row;
+}
+
+/* 18. الشاشات المتوسطة */
+
+@media (max-width: 1000px) {
+
+    .nav-menu {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+
+    .nav-menu li a {
+        padding: 13px 12px;
+    }
+
+    .services-grid,
+    .specialties-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* 19. الهواتف المحمولة */
+
+@media (max-width: 650px) {
+
+    .top-bar {
+        padding: 9px 15px;
+    }
+
+    .main-header {
+        padding: 15px;
+    }
+
+    .logo-area {
+        gap: 12px;
+    }
+
+    .logo-area img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .header-title h1 {
+        font-size: 16px;
+    }
+
+    .header-title p {
+        font-size: 11px;
+    }
+
+    .nav-menu {
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+
+    .nav-menu li a {
+        font-size: 12px;
+        padding: 12px 10px;
+    }
+
+    .hero-section {
+        padding: 50px 22px;
+        min-height: auto;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h2 {
+        font-size: 28px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-decoration {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hero-icon {
+        font-size: 75px;
+    }
+
+    .circle-one {
+        width: 155px;
+        height: 155px;
+    }
+
+    .circle-two {
+        width: 200px;
+        height: 200px;
+    }
+
+    .page-banner {
+        padding: 40px 15px;
+    }
+
+    .page-banner h2 {
+        font-size: 25px;
+    }
+
+    .page-section {
+        margin: 35px auto;
+        padding: 0 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .services-grid,
+    .specialties-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .schedule-card,
+    .notice-card,
+    .academic-card {
+        padding: 20px 15px;
+    }
+
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .form-options {
+        gap: 13px;
+    }
+
+}
+
+/* 20. تحسينات إضافية */
+
+::selection {
+    background-color: var(--gold);
+    color: var(--navy-dark);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 25px 0;
+}
+
+strong,
+b {
+    color: var(--navy);
+}
+
+i {
+    line-height: 1;
+}

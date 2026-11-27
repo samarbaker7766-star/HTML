@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>بوابة الطلاب | الجامعة الإسلامية بمنيسوتا</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- تنسيق داخلي إضافي -->
+    <style>
+
+        .welcome-note {
+            width: 75%;
+            max-width: 750px;
+            margin: 25px auto;
+            padding: 18px 25px;
+            background-color: #f5f3ee;
+            border-right: 4px solid #c9a45c;
+            border-radius: 8px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .welcome-note p {
+            margin: 0;
+            line-height: 1.9;
+        }
+
+        .home-highlight {
+            color: #c9a45c;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .welcome-note {
+                width: 95%;
+                padding: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- الشريط العلوي -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+
+            <div>
+                <i class="fas fa-graduation-cap"></i>
+                <span data-ar="بوابة الطلاب الإلكترونية"
+                      data-en="Student Electronic Portal">
+                    بوابة الطلاب الإلكترونية
+                </span>
+            </div>
+
+            <div class="top-links">
+                <a href="https://www.ium-usa.com/" target="_blank">
+                    <i class="fas fa-university"></i>
+                    <span data-ar="الموقع الرسمي للجامعة"
+                          data-en="Official University Website">
+                        الموقع الرسمي للجامعة
+                    </span>
+                </a>
+
+                <button type="button" id="languageToggle" class="language-button">
+                    <i class="fas fa-globe"></i>
+                    English
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- رأس الموقع -->
+    <header class="main-header">
+
+        <div class="container header-content">
+
+            <a href="index.html" class="logo-area">
+                <img src="images/logo.jpeg"
+                     width="85"
+                     height="85"
+                     alt="شعار الجامعة الإسلامية بمنيسوتا">
+
+                <div class="header-title">
+                    <h1 data-ar="الجامعة الإسلامية بمنيسوتا"
+                        data-en="Islamic University of Minnesota">
+                        الجامعة الإسلامية بمنيسوتا
+                    </h1>
+
+                    <p data-ar="كلية الحاسبات وتقنية المعلومات"
+                       data-en="College of Computing and Information Technology">
+                        كلية الحاسبات وتقنية المعلومات
+                    </p>
+                </div>
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- قائمة التنقل -->
+    <nav class="main-nav">
+        <div class="container">
+
+            <ul class="nav-menu">
+
+                <li>
+                    <a href="index.html" class="active">
+                        <i class="fas fa-house"></i>
+                        <span data-ar="الرئيسية" data-en="Home">الرئيسية</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="profile.html">
+                        <i class="fas fa-user"></i>
+                        <span data-ar="الملف الشخصي" data-en="Profile">الملف الشخصي</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="specialties.html">
+                        <i class="fas fa-book-open"></i>
+                        <span data-ar="التخصصات" data-en="Specialties">التخصصات</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="schedule.html">
+                        <i class="fas fa-calendar-days"></i>
+                        <span data-ar="جدول المحاضرات" data-en="Schedule">جدول المحاضرات</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="announcements.html">
+                        <i class="fas fa-bullhorn"></i>
+                        <span data-ar="الإعلانات" data-en="Announcements">الإعلانات</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        <i class="fas fa-circle-info"></i>
+                        <span data-ar="عن المشروع" data-en="About">عن المشروع</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="videos.html">
+                        <i class="fas fa-photo-film"></i>
+                        <span data-ar="الوسائط" data-en="Media">الوسائط</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="register.html">
+                        <i class="fas fa-user-plus"></i>
+                        <span data-ar="التسجيل" data-en="Register">التسجيل</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+                        <i class="fas fa-envelope"></i>
+                        <span data-ar="تواصل معنا" data-en="Contact">تواصل معنا</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main>
+
+        <!-- واجهة الترحيب -->
+        <section class="hero-section">
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="hero-label"
+                          data-ar="مرحباً بك في بوابة الطلاب"
+                          data-en="Welcome to the Student Portal">
+                        مرحباً بك في بوابة الطلاب
+                    </span>
+
+                    <h2 data-ar="مستقبلك يبدأ من هنا"
+                        data-en="Your Future Starts Here">
+                        مستقبلك يبدأ من هنا
+                    </h2>
+
+                    <p data-ar="بوابتك الجامعية للوصول إلى المعلومات الأكاديمية والخدمات الطلابية بكل سهولة."
+                       data-en="Your university portal for easy access to academic information and student services.">
+                        بوابتك الجامعية للوصول إلى المعلومات الأكاديمية والخدمات الطلابية بكل سهولة.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="specialties.html" class="btn btn-gold">
+                            <span data-ar="اكتشف التخصصات"
+                                  data-en="Explore Specialties">
+                                اكتشف التخصصات
+                            </span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+
+                        <a href="about.html" class="btn btn-outline">
+                            <span data-ar="تعرف على المشروع"
+                                  data-en="About the Project">
+                                تعرف على المشروع
+                            </span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-decoration">
+                    <div class="hero-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+
+                    <span class="decoration-circle circle-one"></span>
+                    <span class="decoration-circle circle-two"></span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- نبذة مختصرة -->
+        <section class="page-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span data-ar="بوابتك الجامعية"
+                          data-en="Your University Portal">
+                        بوابتك الجامعية
+                    </span>
+
+                    <h2 data-ar="كل ما تحتاجه في مكان واحد"
+                        data-en="Everything You Need in One Place">
+                        كل ما تحتاجه في مكان واحد
+                    </h2>
+
+                    <p data-ar="يمكنك الانتقال بسهولة إلى الأقسام المختلفة من خلال البطاقات التالية."
+                       data-en="Easily navigate to the different sections using the cards below.">
+                        يمكنك الانتقال بسهولة إلى الأقسام المختلفة من خلال البطاقات التالية.
+                    </p>
+
+                </div>
+
+                <div class="welcome-note">
+                    <p data-ar="نسعى إلى توفير تجربة جامعية منظمة وسهلة تساعد الطالب على الوصول إلى المعلومات المهمة."
+                       data-en="We aim to provide an organized and simple university experience that helps students access important information.">
+                        نسعى إلى توفير تجربة جامعية منظمة وسهلة تساعد الطالب على الوصول إلى المعلومات المهمة.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- بطاقات الخدمات -->
+        <section class="page-section services-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span data-ar="الخدمات الأكاديمية"
+                          data-en="Academic Services">
+                        الخدمات الأكاديمية
+                    </span>
+
+                    <h2 data-ar="استكشف أقسام البوابة"
+                        data-en="Explore Portal Sections">
+                        استكشف أقسام البوابة
+                    </h2>
+
+                </div>
+
+                <div class="services-grid">
+
+                    <a href="profile.html" class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3 data-ar="الملف الشخصي"
+                            data-en="Student Profile">
+                            الملف الشخصي
+                        </h3>
+                        <p data-ar="عرض المعلومات الشخصية والأكاديمية."
+                           data-en="View personal and academic information.">
+                            عرض المعلومات الشخصية والأكاديمية.
+                        </p>
+                        <span data-ar="عرض التفاصيل"
+                              data-en="View Details">
+                            عرض التفاصيل
+                        </span>
+                    </a>
+
+                    <a href="specialties.html" class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3 data-ar="التخصصات"
+                            data-en="Specialties">
+                            التخصصات
+                        </h3>
+                        <p data-ar="تعرف على التخصصات والبرامج الأكاديمية."
+                           data-en="Explore academic programs and specialties.">
+                            تعرف على التخصصات والبرامج الأكاديمية.
+                        </p>
+                        <span data-ar="عرض التفاصيل"
+                              data-en="View Details">
+                            عرض التفاصيل
+                        </span>
+                    </a>
+
+                    <a href="schedule.html" class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <h3 data-ar="جدول المحاضرات"
+                            data-en="Lecture Schedule">
+                            جدول المحاضرات
+                        </h3>
+                        <p data-ar="الوصول إلى جدول المحاضرات الجامعية."
+                           data-en="Access the university lecture schedule.">
+                            الوصول إلى جدول المحاضرات الجامعية.
+                        </p>
+                        <span data-ar="عرض التفاصيل"
+                              data-en="View Details">
+                            عرض التفاصيل
+                        </span>
+                    </a>
+
+                    <a href="announcements.html" class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3 data-ar="الإعلانات الجامعية"
+                            data-en="University Announcements">
+                            الإعلانات الجامعية
+                        </h3>
+                        <p data-ar="متابعة الإعلانات والمستجدات الجامعية."
+                           data-en="Follow university news and announcements.">
+                            متابعة الإعلانات والمستجدات الجامعية.
+                        </p>
+                        <span data-ar="عرض التفاصيل"
+                              data-en="View Details">
+                            عرض التفاصيل
+                        </span>
+                    </a>
+
+                    <a href="register.html" class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-file-signature"></i>
+                        </div>
+                        <h3 data-ar="التسجيل"
+                            data-en="Registration">
+                            التسجيل
+                        </h3>
+                        <p data-ar="الانتقال إلى نموذج تسجيل طالب جديد."
+                           data-en="Go to the new student registration form.">
+                            الانتقال إلى نموذج تسجيل طالب جديد.
+                        </p>
+                        <span data-ar="عرض التفاصيل"
+                              data-en="View Details">
+                            عرض التفاصيل
+                        </span>
+                    </a>
+
+                    <a href="contact.html" class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 data-ar="الدعم والتواصل"
+                            data-en="Support & Contact">
+                            الدعم والتواصل
+                        </h3>
+                        <p data-ar="الوصول إلى معلومات التواصل والدعم."
+                           data-en="Access contact and support information.">
+                            الوصول إلى معلومات التواصل والدعم.
+                        </p>
+                        <span data-ar="عرض التفاصيل"
+                              data-en="View Details">
+                            عرض التفاصيل
+                        </span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- نبذة باللغة الإنجليزية -->
+        <section class="page-section english-intro">
+
+            <div class="container">
+
+                <div class="english-content">
+
+                    <span class="home-highlight">
+                        ABOUT THE UNIVERSITY
+                    </span>
+
+                    <h2>Islamic University of Minnesota</h2>
+
+                    <p>
+                        The Islamic University of Minnesota provides academic
+                        programs and educational opportunities in different
+                        fields of knowledge.
+                    </p>
+
+                    <p>
+                        This student portal project is designed to organize
+                        important student information and make academic
+                        sections easier to access.
+                    </p>
+
+                    <a href="about.html" class="btn btn-gold">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- التذييل -->
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div>
+                    <h3 data-ar="الجامعة الإسلامية بمنيسوتا"
+                        data-en="Islamic University of Minnesota">
+                        الجامعة الإسلامية بمنيسوتا
+                    </h3>
+
+                    <p data-ar="كلية الحاسبات وتقنية المعلومات"
+                       data-en="College of Computing and Information Technology">
+                        كلية الحاسبات وتقنية المعلومات
+                    </p>
+                </div>
+
+                <div class="footer-links">
+
+                    <a href="index.html"
+                       data-ar="الرئيسية"
+                       data-en="Home">الرئيسية</a>
+
+                    <a href="about.html"
+                       data-ar="عن المشروع"
+                       data-en="About">عن المشروع</a>
+
+                    <a href="register.html"
+                       data-ar="التسجيل"
+                       data-en="Register">التسجيل</a>
+
+                    <a href="contact.html"
+                       data-ar="تواصل معنا"
+                       data-en="Contact">تواصل معنا</a>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <p class="copyright"
+               data-ar="جميع الحقوق محفوظة © الجامعة الإسلامية بمنيسوتا"
+               data-en="All Rights Reserved © Islamic University of Minnesota">
+                جميع الحقوق محفوظة © الجامعة الإسلامية بمنيسوتا
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
